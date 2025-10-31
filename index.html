@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My ToDo App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="./ikonica.png">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>My ToDos</h1>
+            <div class="input-container">
+                <input type="text" id="todo-input" placeholder="Add a new task...">
+                <button id="add-btn">Add</button>
+            </div>
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search tasks...">
+                <button id="search-btn">Search</button>
+            </div>
+        </header>
+        
+        <main>
+            <ul id="todo-list"></ul>
+        </main>
+        
+        <footer>
+            <p>Total tasks completed: <span id="task-count">0</span></p>
+        </footer>
+        <div class="controls">
+            <div class="theme-toggle">
+                <button id="theme-btn">🌙 Dark Mode</button>
+            </div>
+            <div class="filters">
+                <button id="filter-all">All</button>
+                <button id="filter-completed">Completed</button>
+                <button id="filter-incompleted">Incompleted</button>
+            </div>
+        </div>
+    </div>
+    
+    
+</body>
+</html>
